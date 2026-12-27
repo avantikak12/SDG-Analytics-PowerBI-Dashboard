@@ -9,6 +9,20 @@ This project explores country-level progress toward the United Nations Sustainab
 
 The dashboard enables users to examine sustainability indicators, compare performance across countries, and identify trends over time through data-driven visualizations.
 
+## Dashboard Preview
+
+### 1. Sustainable Development Goals Overview
+![SDG Overview](images/sdg-overview.png)
+
+### 2. Geographical Analysis of SDG Performance
+![Geographical Analysis](images/sdg-geographical-analysis.png)
+
+### 3. SDG 6: Clean Water and Sanitation
+![SDG 6 Analysis](images/sdg6-analysis.png)
+
+### 4. Cross-Country SDG Performance Comparison
+![Country Comparison](images/sdg-country-comparison.png)
+
 ## Sustainable Development Goals Covered
 
 - **SDG 1:** No Poverty
